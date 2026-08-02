@@ -1,7 +1,7 @@
 # ResumeSignal — AI Resume Reviewer
 
 <p align="center">
-  <img src="frontend/public/fav.png" alt="ResumeSignal" width="96" height="96" />
+  <img src="frontend/public/fav.svg" alt="ResumeSignal" width="96" height="96" />
 </p>
 
 <p align="center">
@@ -20,13 +20,7 @@
 
 ## Screenshots
 
-| Landing | Upload & extract |
-| --- | --- |
-| ![Landing page](shots/capture1.PNG) | ![Resume upload preview](shots/capture2.PNG) |
-
-| Score dashboard | Analysis history |
-| --- | --- |
-| ![Analysis scores and recommendations](shots/capture3.PNG) | ![Guest analysis history](shots/capture4.PNG) |
+![ResumeSignal product UI](shots/product-ui.png)
 
 ---
 

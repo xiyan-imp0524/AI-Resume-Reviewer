@@ -8,7 +8,7 @@ export function SiteHeader() {
   return (
     <header className="site-header">
       <Link href="/" className="brand">
-        <Image src="/fav.png" alt="" width={28} height={28} priority />
+        <Image src="/fav.svg" alt="" width={28} height={28} priority />
         Resume<span>Signal</span>
       </Link>
       <nav>

@@ -6,15 +6,15 @@ export const metadata: Metadata = {
   description:
     "Upload a resume, paste a job description, and get explainable scores, ATS guidance, and rewrite suggestions.",
   icons: {
-    icon: [{ url: "/fav.png", type: "image/png" }],
-    shortcut: "/fav.png",
-    apple: "/fav.png",
+    icon: [{ url: "/fav.svg", type: "image/svg+xml" }],
+    shortcut: "/fav.svg",
+    apple: "/fav.svg",
   },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en">
+    <html lang="en" style={{ colorScheme: "dark" }}>
       <body>{children}</body>
     </html>
   );
