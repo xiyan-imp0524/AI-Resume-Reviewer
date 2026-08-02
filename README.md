@@ -1,18 +1,18 @@
-# ResumeSignal — AI Resume Reviewer
+﻿# ResumeSignal â€” AI Resume Reviewer
 
 <p align="center">
   <img src="frontend/public/fav.png" alt="ResumeSignal" width="96" height="96" />
 </p>
 
 <p align="center">
-  <strong>Explainable AI resume review</strong> — scores, ATS guidance, keyword gaps, and bullet rewrites<br/>
+  <strong>Explainable AI resume review</strong> â€” scores, ATS guidance, keyword gaps, and bullet rewrites<br/>
   against a real job description. Built as a portfolio sample with Next.js + FastAPI + PostgreSQL.
 </p>
 
 <p align="center">
-  <a href="#screenshots">Screenshots</a> ·
-  <a href="#quick-start-local-no-docker">Quick start</a> ·
-  <a href="#architecture">Architecture</a> ·
+  <a href="#screenshots">Screenshots</a> Â·
+  <a href="#quick-start-local-no-docker">Quick start</a> Â·
+  <a href="#architecture">Architecture</a> Â·
   <a href="#api">API</a>
 </p>
 
@@ -23,6 +23,11 @@
 ![ResumeSignal product UI](shots/product-ui.png)
 
 ---
+
+## Maintainers
+
+- **Xiyan** ([@xiyan-imp0524](https://github.com/xiyan-imp0524)) — product & full-stack
+- **Leon Lan** ([@leon8875](https://github.com/leon8875)) — reviews & docs
 
 ## What it does
 
@@ -45,14 +50,14 @@ Includes a one-click **Daniel demo** storyline for portfolio walkthroughs.
 
 ```text
 Next.js Frontend
-      ↓
+      â†“
 FastAPI Backend
-      ↓
-Resume Processing → LLM Provider Adapter → Scoring Engine
-      ↓                      ↓
+      â†“
+Resume Processing â†’ LLM Provider Adapter â†’ Scoring Engine
+      â†“                      â†“
  PostgreSQL           Ollama / OpenAI / Anthropic
-      ↓
-Storage Adapter → local disk or AWS S3
+      â†“
+Storage Adapter â†’ local disk or AWS S3
 ```
 
 **Env switchable:**
@@ -143,16 +148,16 @@ ollama pull llama3.1
 
 | Variable | Values |
 | --- | --- |
-| `QUEUE_BACKEND` | `inline` (default — FastAPI background tasks) or `redis` |
+| `QUEUE_BACKEND` | `inline` (default â€” FastAPI background tasks) or `redis` |
 | `REDIS_URL` | e.g. `redis://localhost:6379/0` |
 
 With Redis:
 
 ```bash
-# terminal 1 — API
+# terminal 1 â€” API
 uvicorn app.main:app --reload --port 8000
 
-# terminal 2 — worker
+# terminal 2 â€” worker
 arq app.worker.WorkerSettings
 ```
 
@@ -184,7 +189,7 @@ docker compose --profile ollama up --build
 1. Open **Try Daniel's demo** on the landing page
 2. Upload the prefilled mid-level Python resume
 3. Keep the Senior Full-Stack JD (mentions Docker, CI/CD, etc.)
-4. Run analysis — expect strong Python/FastAPI/AWS matches and missing Docker/CI/CD
+4. Run analysis â€” expect strong Python/FastAPI/AWS matches and missing Docker/CI/CD
 5. Rewrite `Developed backend APIs using FastAPI.` into a quantified bullet
 6. Export the Markdown report
 
@@ -256,12 +261,12 @@ pytest
 
 ```text
 /
-├── frontend/          Next.js App Router + Tailwind
-├── backend/           FastAPI + SQLAlchemy + Alembic
-├── fixtures/          Demo resume + JD
-├── shots/             README screenshots
-├── docker-compose.yml
-└── .env.example
+â”œâ”€â”€ frontend/          Next.js App Router + Tailwind
+â”œâ”€â”€ backend/           FastAPI + SQLAlchemy + Alembic
+â”œâ”€â”€ fixtures/          Demo resume + JD
+â”œâ”€â”€ shots/             README screenshots
+â”œâ”€â”€ docker-compose.yml
+â””â”€â”€ .env.example
 ```
 
 ---
@@ -273,3 +278,4 @@ pytest
 - **DB:** PostgreSQL (SQLite supported for quick demos)
 - **LLM:** Ollama / OpenAI / Anthropic (env switch)
 - **Storage:** Local disk or AWS S3 (env switch)
+
