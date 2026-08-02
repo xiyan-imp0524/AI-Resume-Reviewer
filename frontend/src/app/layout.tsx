@@ -6,10 +6,7 @@ export const metadata: Metadata = {
   description:
     "Upload a resume, paste a job description, and get explainable scores, ATS guidance, and rewrite suggestions.",
   icons: {
-    icon: [
-      { url: "/fav.png", type: "image/png", sizes: "64x64" },
-      { url: "/fav.svg", type: "image/svg+xml" },
-    ],
+    icon: [{ url: "/fav.png", type: "image/png", sizes: "64x64" }],
     shortcut: "/fav.png",
     apple: "/apple-touch-icon.png",
   },
