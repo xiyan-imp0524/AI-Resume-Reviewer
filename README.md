@@ -1,7 +1,7 @@
 # ResumeSignal — AI Resume Reviewer
 
 <p align="center">
-  <img src="frontend/public/fav.svg" alt="ResumeSignal" width="96" height="96" />
+  <img src="frontend/public/fav.png" alt="ResumeSignal" width="96" height="96" />
 </p>
 
 <p align="center">
