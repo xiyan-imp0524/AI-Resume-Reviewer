@@ -91,6 +91,9 @@ If the LLM provider is unreachable, the backend falls back to a deterministic mo
 
 ## Quick start (local, no Docker)
 
+For common local questions, see [docs/LOCAL_DEMO_FAQ.md](docs/LOCAL_DEMO_FAQ.md).
+
+
 ### 1. Backend
 
 ```bash
@@ -278,4 +281,5 @@ pytest
 - **DB:** PostgreSQL (SQLite supported for quick demos)
 - **LLM:** Ollama / OpenAI / Anthropic (env switch)
 - **Storage:** Local disk or AWS S3 (env switch)
+
 
